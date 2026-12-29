@@ -1,0 +1,26 @@
+/* Button & Broom page shell: a dark arena wall around the sheet. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #17324a 0%, #0a1622 55%, #050b12 100%);
+  color: #eaf4fb;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  overflow: hidden;
+}
+#stage {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+}
+#rink {
+  width: min(100%, calc((100vh - 20px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55), 0 0 0 1px rgba(160, 210, 240, .25);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+#fallback { display: none; }
+</style>
